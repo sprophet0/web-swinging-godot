@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3 uid="uid://nbo5ldmajt0c"]
+
+[ext_resource type="PackedScene" uid="uid://d3lfjix8b6h17" path="res://assets/spiderman_web/scene.gltf" id="1_c6sk7"]
+
+[node name="web" type="Node3D"]
+
+[node name="Sketchfab_Scene" parent="." instance=ExtResource("1_c6sk7")]
